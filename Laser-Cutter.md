@@ -12,3 +12,9 @@
 * Always remember to use the fume extractor and the air compressor for better cuts and to prevent fire
 * Seriously, don't use unapproved materials. And don't assume you know what an unlabeled plastic is made of.
 * The laser cutter must always be watched while in use
+
+## Setup/usage
+* You need a computer with the [correct driver](https://www.epiloglaser.com/tech-support/mini-helix-drivers.htm) installed
+* The laser cutter is used by printing to it
+* Adjust settings with the "Properties" option in the print dialog
+* Recommended starting points for the settings for various materials can be found in the [manual](https://www.epiloglaser.com/assets/downloads/manuals/legend-manual-web.pdf)
