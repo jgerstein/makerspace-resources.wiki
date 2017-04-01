@@ -17,4 +17,6 @@
 * You need a computer with the [correct driver](https://www.epiloglaser.com/tech-support/mini-helix-drivers.htm) installed
 * The laser cutter is used by printing to it
 * Adjust settings with the "Properties" option in the print dialog
-* Recommended starting points for the settings for various materials can be found in the [manual](https://www.epiloglaser.com/assets/downloads/manuals/legend-manual-web.pdf)
+* Recommended starting points for the settings for various materials can be found in the [manual](https://www.epiloglaser.com/assets/downloads/manuals/legend-manual-web.pdf). The printed version of this manual is kept on top of the fume extractor.
+* Anything that can be printed can be used for a raster engraving. This will etch a design in using grayscale to control the strength of the engraving.
+* To produce a vector cut, you need a vector stroke with a width of .001" (.072 points) or less.
